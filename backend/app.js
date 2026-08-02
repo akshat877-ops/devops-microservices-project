@@ -1,11 +1,20 @@
 require("dotenv").config();
 const express = require("express");
-
+const cors = require("cors"); 
 const app = express();
-
+app.use(cors());
 const PORT = process.env.PORT || 3000;
 
+// Kubernetes Health Check
 app.get("/", (req, res) => {
+    res.json({
+        message: "DevOps Microservices API - Version 2",
+        version: "2.0.0"
+    });
+});
+
+
+app.get("/api", (req, res) => {
     res.json({
         message: "DevOps Microservices API - Version 2",
         version: "2.0.0"

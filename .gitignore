@@ -1,15 +1,48 @@
+# Node
 node_modules/
-.env
-*.log
+npm-debug.log*
+package-lock.json.bak
 
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Build output
+dist/
+build/
+
+# Coverage
 coverage/
 
-.DS_Store
-Thumbs.db
-
+# IDE
 .vscode/
 .idea/
 
+# OS
+.DS_Store
+Thumbs.db
+
+# Vim
 *.swp
 
+# Docker
 docker-data/
+
+# AWS
+aws/
+awscliv2.zip
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Kubernetes
+*.kubeconfig
+
+# Misc
+*.zip
